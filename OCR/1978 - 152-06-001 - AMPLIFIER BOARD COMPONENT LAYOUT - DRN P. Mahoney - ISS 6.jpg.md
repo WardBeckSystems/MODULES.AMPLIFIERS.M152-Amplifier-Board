@@ -37,7 +37,7 @@ Wiki page: [M152](../../../../PAGES/M152.md)
 - **Words (OCR):** 34 in 30 lines: 23 · Q2 · 18 Ci8 · R43 · LR48 · C24 · C25 · R44 · Q3 · 24 · 31 · 49
 - **Title block:** (164, 6)–(335, 96) mm: REDRAWN · 87 · ISSUE (DATE · REVISION · APP · WBS WARD-BECK SYSTEMS · M152 · ENG · AMPLIFIER BOARD · COMPONENT · LAYOUT · APP · SCALE · ISSUE · 152-06-001
 
-Every curve, box, word and wire group: [1978 - 152-06-001 - AMPLIFIER BOARD COMPONENT LAYOUT - DRN P. Mahoney - ISS 6 (traced).json](../SCHEMATICS/1978%20-%20152-06-001%20-%20AMPLIFIER%20BOARD%20COMPONENT%20LAYOUT%20-%20DRN%20P.%20Mahoney%20-%20ISS%206%20(traced).json) (the CAD file: `1978 - 152-06-001 - AMPLIFIER BOARD COMPONENT LAYOUT - DRN P. Mahoney - ISS 6 (traced).dxf`).
+Every curve, box, word and wire group: [1978 - 152-06-001 - AMPLIFIER BOARD COMPONENT LAYOUT - DRN P. Mahoney - ISS 6 (traced).json](../SCHEMATICS/1978%20-%20152-06-001%20-%20AMPLIFIER%20BOARD%20COMPONENT%20LAYOUT%20-%20DRN%20P.%20Mahoney%20-%20ISS%206%20%28traced%29.json) (the CAD file: `1978 - 152-06-001 - AMPLIFIER BOARD COMPONENT LAYOUT - DRN P. Mahoney - ISS 6 (traced).dxf`).
 
 ## Full text
 
