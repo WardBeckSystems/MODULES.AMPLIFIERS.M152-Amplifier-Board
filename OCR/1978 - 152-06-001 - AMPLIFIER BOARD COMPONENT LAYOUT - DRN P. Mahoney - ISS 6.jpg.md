@@ -1,5 +1,5 @@
 # 1978 - 152-06-001 - AMPLIFIER BOARD COMPONENT LAYOUT - DRN P. Mahoney - ISS 6.jpg
-Wiki page: [M152](../../../../PAGES/M152.md)
+Wiki page: [M152](../)
 
 
 - **Year:** 1978 (title block date)

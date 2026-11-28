@@ -1,6 +1,6 @@
 # M152 Amplifier Board · Amplifiers
 
-Ward-Beck Systems M152, 1978|11. Wiki page: [M152 on WBSps.ca](https://wardbecksystems.github.io/WBSps.ca/PAGES/M152.html)
+Ward-Beck Systems M152, 1978|11. Wiki page: [M152 on WBSps.ca](https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/MODULES.AMPLIFIERS.M152-Amplifier-Board/)
 
 | Folder | What is in it | Files |
 |---|---|---|
